@@ -1,6 +1,6 @@
 import pytest
 
-from project import (
+from main import (
     apply_find_replace,
     apply_regex,
     apply_auto_number,
